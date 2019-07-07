@@ -3,7 +3,7 @@
 Starting with version 3.0, k4dirstat require KDE Framework 5. From
 version 2.7.0 to 3.0.0 (excluded), k4dirstat require KDE 4.
 
-### Localization {#!localization}
+### Localization
 
 Want to translate k4dirstat in your language but not familiar with
 development tools ? Then have look to [k4dirstat at
