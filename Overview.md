@@ -30,6 +30,10 @@ Versions may not be up to date.
 -   <http://pkgsrc.se/sysutils/k4dirstat>: The pkgsrc/NetBSD/DragonFly
     package (version 2.7.8)
 
+#### Repology
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/k4dirstat.svg)](https://repology.org/project/k4dirstat/versions)
+
 ### Tutorials
 
 -   [Using kdirstat for
