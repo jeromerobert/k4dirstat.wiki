@@ -11,28 +11,21 @@ Transifex](https://www.transifex.com/projects/p/k4dirstat).
 
 ### Distro packages
 
+#### Repology
+
+[![Packaging status](https://repology.org/badge/vertical-allrepos/k4dirstat.svg?columns=4)](https://repology.org/project/k4dirstat/versions)
+
+#### Others
+
 Versions may not be up to date.
 
--   <http://aur.archlinux.org/packages/k4dirstat/>: The Arch package
-    (version 3.2.1)
 -   <https://packages.gentoo.org/packages/kde-misc/kdirstat>: The Gentoo
     package (version 3.2.1)
--   <http://software.opensuse.org/package/k4dirstat>: The OpenSUSE
-    package (version 3.2.2)
--   <https://tracker.debian.org/pkg/k4dirstat>: The Debian package
-    (version 3.2.2)
--   <http://launchpad.net/ubuntu/+source/k4dirstat>: The Ubuntu package
-    (version 3.2.2)
--   <https://src.fedoraproject.org/rpms/k4dirstat>: The Fedora
-    package (version 3.2.0)
 -   <http://pkgsrc.se/sysutils/k4dirstat>: The pkgsrc/NetBSD/DragonFly
     package (version 2.7.8)
 -   <https://launchpad.net/~jeromerobert/+archive/ubuntu/misc/+packages>:
     My Ubuntu PPA (version 3.1.4)
 
-#### Repology
-
-[![Packaging status](https://repology.org/badge/vertical-allrepos/k4dirstat.svg?columns=4)](https://repology.org/project/k4dirstat/versions)
 
 ### Tutorials
 
